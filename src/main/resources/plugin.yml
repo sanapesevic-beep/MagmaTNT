@@ -1,0 +1,10 @@
+name: MagmaTNT
+version: 1.0
+main: ru.magmaworld.magmatnt.MagmaTNT
+api-version: '1.21'
+commands:
+  magmatnt:
+    description: Выдача кастомного динамита
+    permission: magmatnt.admin
+    usage: /magmatnt <x3|x7|x15|spawner50|spawner100|obsidian|water> [игрок] [количество]
+    
